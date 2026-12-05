@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Doreen & Olivier – 20 December 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FBF7EA;--gold:#A8842A;--olive:#44532F;--ink:#2B2A26;--line:#DCCFA6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--cream);color:var(--ink);font:500 19px/1.6 "Cormorant Garamond",Georgia,serif}
+.script{font-family:"Great Vibes","Snell Roundhand",cursive;font-weight:400}
+.hero{position:relative;min-height:92vh;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;color:#fff;padding:2rem 1.2rem 2.4rem;background:#222 url("images/couple.jpg") center 22%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,10,.05) 25%,rgba(20,18,10,.78) 100%)}
+.hero>*{position:relative}
+.hero p{margin:0}
+.fam{font-size:1.05rem;letter-spacing:.04em;opacity:.95}
+h1{margin:.2rem 0 .1rem;font-size:clamp(3.4rem,15vw,6.5rem);line-height:1;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+h1 span{display:block;font-size:.55em}
+.date{font-size:1.5rem;font-weight:700;letter-spacing:.06em;margin-top:.5rem}
+.cd{margin-top:1.4rem;background:rgba(251,247,234,.95);color:var(--ink);border:2px solid var(--gold);border-radius:6px;padding:1.1rem 1.2rem;width:min(100%,480px)}
+.cd .big{font-size:clamp(4.5rem,22vw,7rem);line-height:1;font-weight:700;color:var(--olive)}
+.cd .lab{font-size:1.3rem;font-weight:700}
+.cd .sub{font-size:1rem;margin-top:.2rem}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem}
+.grid b{display:block;font-size:clamp(2.2rem,11vw,3.4rem);line-height:1.05;color:var(--olive);font-variant-numeric:tabular-nums}
+.grid small{font-size:1rem;font-weight:700}
+.hl{margin:.4rem 0 .6rem;font-weight:700;color:var(--gold);font-size:1.15rem}
+.more{margin-top:1.2rem;background:var(--gold);color:#fff;border:2px solid #fff;border-radius:6px;font:700 1.35rem "Cormorant Garamond",Georgia,serif;padding:.85rem 1.4rem;min-height:52px;width:min(100%,480px);cursor:pointer}
+.more:focus-visible{outline:3px solid #fff;outline-offset:3px}
+main{max-width:760px;margin:0 auto;padding:2.5rem 1.2rem 1rem}
+h2{font-size:2.2rem;margin:2.6rem 0 .3rem;text-align:center;color:var(--olive);font-family:"Great Vibes",cursive;font-weight:400;font-size:2.9rem}
+.rule{height:1px;background:var(--line);margin:0 auto 1.2rem;width:120px}
+.verse{text-align:center;font-style:italic;max-width:34em;margin:0 auto}
+.prog{display:grid;gap:.9rem}
+.ev{border:1.5px solid var(--gold);background:#fff9;border-radius:6px;padding:1rem 1.1rem}
+.ev .t{font-size:1.7rem;font-weight:700;color:var(--olive);line-height:1.1}
+.ev .w{font-size:1.15rem;margin:.25rem 0 .6rem}
+.ev .w b{font-weight:700}
+.btn{display:inline-block;background:var(--olive);color:#fff;text-decoration:none;font-weight:700;font-size:1.1rem;padding:.65rem 1.1rem;border-radius:5px;min-height:44px}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ppl{display:grid;gap:1rem}
+.card{border:1.5px solid var(--gold);border-radius:6px;padding:1rem 1.1rem;background:#fff9}
+.card h3{margin:0 0 .5rem;font-size:1.6rem;color:var(--olive)}
+.card a{display:block;color:var(--ink);font-size:1.35rem;font-weight:700;text-decoration:none;padding:.5rem 0;border-top:1px solid var(--line);min-height:44px}
+.card a:first-of-type{border-top:0}
+.inv{display:grid;gap:1rem}
+.inv img{width:100%;height:auto;border:1.5px solid var(--gold);border-radius:4px;display:block}
+footer{text-align:center;padding:2.5rem 1rem 3rem;font-size:1.15rem}
+footer .script{font-size:2.4rem;color:var(--olive)}
+@media(min-width:640px){.ppl{grid-template-columns:1fr 1fr}.inv{grid-template-columns:1fr 1fr}.hero{min-height:88vh}}
+</style></head><body>
+<header class="hero">
+<p class="fam">Together with our families, we invite you</p>
+<h1 class="script">Doreen <span>&amp;</span> Olivier</h1>
+<p class="date">20 December 2026</p>
+<div class="cd" role="timer" aria-live="off">
+<div id="days"><div class="big" id="d">--</div><div class="lab">days to go</div></div>
+<div id="soon" hidden><p class="hl">Only a few days left!</p><div class="grid">
+<div><b id="D">0</b><small>days</small></div><div><b id="H">0</b><small>hours</small></div><div><b id="M">0</b><small>minutes</small></div><div><b id="S">0</b><small>seconds</small></div></div></div>
+<div id="now" hidden><div class="lab">Today is the day!</div><div class="sub">Join us at Ineza Garden (Kinyinya).</div></div>
+<div id="done" hidden><div class="lab">We are married. Thank you for celebrating with us!</div></div>
+</div>
+<button type="button" class="more" id="more" aria-expanded="false" aria-controls="details">Click here for more details</button>
+</header>
+<main id="details" hidden>
+<p class="verse">“This is now bone of my bones and flesh of my flesh.” (Genesis 2:23)</p>
+<h2>Wedding day program</h2><div class="rule"></div>
+<div class="prog">
+<div class="ev"><div class="t">9:00 AM</div><div class="w">Introduction and Dowry Giving at <b>Ineza Garden (Kinyinya)</b></div><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Ineza+Garden+Kinyinya+Kigali" target="_blank" rel="noopener">Get directions</a></div>
+<div class="ev"><div class="t">3:00 PM</div><div class="w">Religious wedding ceremony at <b>ADEPR Nyarutarama</b></div><a class="btn" href="https://www.google.com/maps/search/?api=1&query=ADEPR+Nyarutarama+Kigali" target="_blank" rel="noopener">Get directions</a></div>
+<div class="ev"><div class="t">5:00 PM</div><div class="w">Invited guests will be hosted at <b>Ineza Garden (Kinyinya)</b></div><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Ineza+Garden+Kinyinya+Kigali" target="_blank" rel="noopener">Get directions</a></div>
+</div>
+<h2>Contact us</h2><div class="rule"></div>
+<p class="verse" style="margin-bottom:1rem">Tap a number to call</p>
+<div class="ppl">
+<div class="card"><h3>Doreen (W. Doreen)</h3><a href="tel:+250790859358">0790 859 358</a><a href="tel:+250728108073">0728 108 073</a><a href="tel:+250789522818">0789 522 818</a></div>
+<div class="card"><h3>Olivier (N. Olivier)</h3><a href="tel:+250783094836">0783 094 836</a><a href="tel:+250788922081">0788 922 081</a><a href="tel:+250788757065">0788 757 065</a></div>
+</div>
+<h2>Our invitation</h2><div class="rule"></div>
+<div class="inv">
+<img alt="Invitation in Kinyarwanda" src="images/invitation-kinyarwanda.jpg">
+<img alt="Invitation in English" src="images/invitation-english.jpg">
+</div>
+</main>
+<footer><div class="script">Your presence will be highly appreciated❤️!</div><div>Doreen &amp; Olivier</div></footer>
+<script>
+var T=new Date("2026-12-20T09:00:00+02:00").getTime(), E=new Date("2026-12-21T00:00:00+02:00").getTime();
+function $(i){return document.getElementById(i)}
+function show(id){["days","soon","now","done"].forEach(function(k){$(k).hidden=(k!==id)})}
+function tick(){
+var n=Date.now(),ms=T-n;
+if(n>=E){show("done");return}
+if(ms<=0){show("now");return}
+var s=Math.floor(ms/1000),d=Math.floor(s/86400);
+if(ms<=3*86400000){
+show("soon");$("D").textContent=d;$("H").textContent=Math.floor(s%86400/3600);$("M").textContent=Math.floor(s%3600/60);$("S").textContent=s%60;
+}else{show("days");$("d").textContent=Math.ceil(ms/86400000)}
+}
+$("more").addEventListener("click",function(){var m=$("details");m.hidden=false;this.setAttribute("aria-expanded","true");this.hidden=true;m.scrollIntoView({behavior:"smooth"})});
+tick();setInterval(tick,1000);
+</script></body></html>
