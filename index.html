@@ -26,6 +26,7 @@ h1 span{display:block;font-size:.55em}
 .grid small{font-size:1rem;font-weight:700}
 .hl{margin:.4rem 0 .6rem;font-weight:700;color:var(--gold);font-size:1.15rem}
 .more{margin-top:1.2rem;background:var(--gold);color:#fff;border:2px solid #fff;border-radius:6px;font:700 1.35rem "Cormorant Garamond",Georgia,serif;padding:.85rem 1.4rem;min-height:52px;width:min(100%,480px);cursor:pointer}
+.more.less{background:var(--olive);width:min(100%,320px)}
 .more:focus-visible{outline:3px solid #fff;outline-offset:3px}
 main{max-width:760px;margin:0 auto;padding:2.5rem 1.2rem 1rem}
 h2{font-size:2.2rem;margin:2.6rem 0 .3rem;text-align:center;color:var(--olive);font-family:"Great Vibes",cursive;font-weight:400;font-size:2.9rem}
@@ -71,7 +72,7 @@ footer .script{font-size:2.4rem;color:var(--olive)}
 <div class="ev"><div class="t">5:00 PM</div><div class="w">Invited guests will be hosted at <b>Ineza Garden (Kinyinya)</b></div><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Ineza+Garden+Kinyinya+Kigali" target="_blank" rel="noopener">Get directions</a></div>
 </div>
 <h2>Contact us</h2><div class="rule"></div>
-<p class="verse" style="margin-bottom:1rem">Tap a number to call</p>
+<p class="verse" style="margin-bottom:1rem">Tap a number to call.</p>
 <div class="ppl">
 <div class="card"><h3>Doreen (W. Doreen)</h3><a href="tel:+250790859358">0790 859 358</a><a href="tel:+250728108073">0728 108 073</a><a href="tel:+250789522818">0789 522 818</a></div>
 <div class="card"><h3>Olivier (N. Olivier)</h3><a href="tel:+250783094836">0783 094 836</a><a href="tel:+250788922081">0788 922 081</a><a href="tel:+250788757065">0788 757 065</a></div>
@@ -81,8 +82,9 @@ footer .script{font-size:2.4rem;color:var(--olive)}
 <img alt="Invitation in Kinyarwanda" src="images/invitation-kinyarwanda.jpg">
 <img alt="Invitation in English" src="images/invitation-english.jpg">
 </div>
+<div style="text-align:center;margin:2.2rem 0 0.5rem"><button type="button" class="more less" id="less">See less</button></div>
 </main>
-<footer><div class="script">Your presence will be highly appreciated❤️!</div><div>Doreen &amp; Olivier</div></footer>
+<footer><div class="script">Your presence will be highly appreciated</div><div>Doreen &amp; Olivier</div></footer>
 <script>
 var T=new Date("2026-12-20T09:00:00+02:00").getTime(), E=new Date("2026-12-21T00:00:00+02:00").getTime();
 function $(i){return document.getElementById(i)}
@@ -97,5 +99,6 @@ show("soon");$("D").textContent=d;$("H").textContent=Math.floor(s%86400/3600);$(
 }else{show("days");$("d").textContent=Math.ceil(ms/86400000)}
 }
 $("more").addEventListener("click",function(){var m=$("details");m.hidden=false;this.setAttribute("aria-expanded","true");this.hidden=true;m.scrollIntoView({behavior:"smooth"})});
+$("less").addEventListener("click",function(){$("details").hidden=true;var b=$("more");b.hidden=false;b.setAttribute("aria-expanded","false");window.scrollTo({top:0,behavior:"smooth"})});
 tick();setInterval(tick,1000);
 </script></body></html>
