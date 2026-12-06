@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Doreen &amp; Olivier – 20 December 2026">
+<meta property="og:description" content="Ikaze mu bukwe bwacu. Reba iminsi isigaye, aho bizabera n'imibare ya telefoni.">
+<meta property="og:url" content="https://doreen-olivier-bigday.vercel.app">
+<meta property="og:image" content="https://doreen-olivier-bigday.vercel.app/images/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <title>Doreen & Olivier – 20 December 2026</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
@@ -89,14 +96,15 @@ footer .script{font-size:2.4rem;color:var(--olive)}
 var T=new Date("2026-12-20T09:00:00+02:00").getTime(), E=new Date("2026-12-21T00:00:00+02:00").getTime();
 function $(i){return document.getElementById(i)}
 function show(id){["days","soon","now","done"].forEach(function(k){$(k).hidden=(k!==id)})}
+function dleft(){var k=new Date(Date.now()+2*3600000);return Math.round((Date.UTC(2026,11,20)-Date.UTC(k.getUTCFullYear(),k.getUTCMonth(),k.getUTCDate()))/86400000)}
 function tick(){
 var n=Date.now(),ms=T-n;
 if(n>=E){show("done");return}
 if(ms<=0){show("now");return}
-var s=Math.floor(ms/1000),d=Math.floor(s/86400);
-if(ms<=3*86400000){
-show("soon");$("D").textContent=d;$("H").textContent=Math.floor(s%86400/3600);$("M").textContent=Math.floor(s%3600/60);$("S").textContent=s%60;
-}else{show("days");$("d").textContent=Math.ceil(ms/86400000)}
+var s=Math.floor(ms/1000),dl=dleft();
+if(dl<=3){
+show("soon");$("D").textContent=Math.floor(s/86400);$("H").textContent=Math.floor(s%86400/3600);$("M").textContent=Math.floor(s%3600/60);$("S").textContent=s%60;
+}else{show("days");$("d").textContent=dl}
 }
 $("more").addEventListener("click",function(){var m=$("details");m.hidden=false;this.setAttribute("aria-expanded","true");this.hidden=true;m.scrollIntoView({behavior:"smooth"})});
 $("less").addEventListener("click",function(){$("details").hidden=true;var b=$("more");b.hidden=false;b.setAttribute("aria-expanded","false");window.scrollTo({top:0,behavior:"smooth"})});
